@@ -67,4 +67,4 @@ May 2027 bring happiness, success, peace, love, and countless beautiful memories
 
 Made with ❤️ and a little magic.
 no copyrighted music file.
-- The website does not collect or store visitor information.
+ 
