@@ -5,7 +5,7 @@ A magical and interactive New Year surprise website created to share happiness, 
 
 ## 🌸 Live Demo
 
-Coming Soon!
+https://imalsha-dilshani.github.io/2027-new-year-surprise/
 
 ## ✨ Features
 
